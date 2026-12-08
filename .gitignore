@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (Rubric: do not commit large data to git)
+data/*.parquet
+data/*.csv
+*.parquet
+*.zip
+*.tar.gz
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Streamlit local settings & cache
+.streamlit/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+
+models/*.joblib
